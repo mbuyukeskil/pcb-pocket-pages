@@ -1,6 +1,6 @@
 'use strict';
-const version = "b0207756ebaaeca6a754";
-const files = ["assets/index-Ci8iZxAD.js","assets/index-nTidDhDW.css","icons/pocket-180.png","icons/pocket-192.png","icons/pocket-512.png","index.html","manifest.webmanifest","third-party-licenses.md"];
+const version = "d29d4cf727268ec93bf4";
+const files = ["assets/index-DU7ua5h0.js","assets/index-Dih_lxqt.css","assets/validate-worker-S08Mk9nA.js","assets/viewer-BTAUJMzk.js","icons/pocket-180.png","icons/pocket-192.png","icons/pocket-512.png","index.html","kicanvas-notice.txt","manifest.webmanifest","third-party-licenses.md"];
 const scope = new URL(self.registration.scope);
 const cachePrefix = `pcb-pocket:${scope.pathname}:`;
 const cacheName = cachePrefix + version;
